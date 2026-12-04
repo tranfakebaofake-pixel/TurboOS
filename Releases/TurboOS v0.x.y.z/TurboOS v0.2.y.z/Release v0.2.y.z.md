@@ -1,7 +1,7 @@
 # TurboOS Kernel v0.2 — Release Log
 
 **Release date:** December 2, 2026  
-**Release type:** Vice-major release
+**Release type:** Major release
 
 ## Overview
 
